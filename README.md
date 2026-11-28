@@ -2,17 +2,17 @@
 
 ---
 
-- **Software Engineering Student** at Addis Ababa University (AAU), passionate about building clean, responsive user interfaces and intelligent web applications.
-- **Focus Areas:** Modern Frontend Development (React) & Artificial Intelligence / Machine Learning   
-- **Frontend Specialist:** Crafting fast, component-driven web apps using **React**, **Vite**, **JavaScript (ES6+)**, **HTML5**, and **CSS3**.
-- **Project Driven:** Developing interactive web applications, modern UI tools, and intelligent software solutions.
+- **Software Engineering Student** at Addis Ababa University (AAU), passionate about building clean, scalable, responsive user interfaces and full-stack web applications.
+- **Focus Areas:** Modern Full-Stack Frontend Development (Next.js & React) & Artificial Intelligence / Machine Learning 
+- **Frontend Specialist:** Crafting fast, SEO-friendly, component-driven web apps using **Next.js**, **React**, **TypeScript**, **JavaScript (ES6+)**, **HTML5**, and **CSS3**.
+- **Project Driven:** Developing interactive web applications, API-integrated platforms, modern UI tools, and intelligent software solutions.
 
 ---
 
 ### Tech & Tools
 
-- **Frontend & Build Tools:** React, Vite, JavaScript (ES6+), HTML5, CSS3, Responsive Design
-- **Languages:** JavaScript, Python, C++, Java
+- **Frontend & Build Tools:** Next.js, React, TypeScript, JavaScript (ES6+), Vite, HTML5, CSS3, shadcn/ui, Responsive Design
+- **Languages:** TypeScript, JavaScript, Python, C++, Java
 - **AI & Data Science:** ML Fundamentals, Python (Data Processing & Model Exploration)
 - **Version Control:** Git, GitHub, GitHub Desktop
 - **Developer Tools:** VS Code, Intellij
