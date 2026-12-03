@@ -14,7 +14,6 @@
 - **Frontend & Build Tools:** Next.js, React, TypeScript, JavaScript (ES6+), Vite, HTML5, CSS3, shadcn/ui, Responsive Design
 - **Languages:** TypeScript, JavaScript, Python, C++, Java
 - **AI & Data Science:** ML Fundamentals, Python (Data Processing & Model Exploration)
-- **Version Control:** Git, GitHub, GitHub Desktop
 
 ---
 
