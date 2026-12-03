@@ -15,7 +15,6 @@
 - **Languages:** TypeScript, JavaScript, Python, C++, Java
 - **AI & Data Science:** ML Fundamentals, Python (Data Processing & Model Exploration)
 - **Version Control:** Git, GitHub, GitHub Desktop
-- **Developer Tools:** VS Code
 
 ---
 
